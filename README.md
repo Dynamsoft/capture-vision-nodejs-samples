@@ -218,6 +218,14 @@ If you have installed the AI model package, and you called `CaptureVisionRouter.
 +     {
 +         "Name": "OneDLocalization",
 +         "MaxModelInstances": 4
++     },
++     {
++         "Name": "PDF417Deblur",
++         "MaxModelInstances": 4
++     },
++     {
++         "Name": "PDF417Localization",
++         "MaxModelInstances": 4
 +     }
   ]
 }
