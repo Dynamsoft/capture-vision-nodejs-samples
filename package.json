@@ -1,6 +1,6 @@
 {
   "name": "dynamsoft-capture-vision-for-node",
-  "version": "3.6.4003",
+  "version": "3.6.6000",
   "description": "Dynamsoft Capture Vision (DCV) is a comprehensive SDK that integrates various functional products. It encompasses image capture, content understanding, result parsing, and interactive workflow. Essentially, DCV processes images to extract specific information that is meaningful within a business context.",
   "keywords": [
     "JavaScript barcode",
@@ -51,7 +51,7 @@
     "koffi": "^2.9.1"
   },
   "peerDependencies": {
-    "dynamsoft-capture-vision-for-node-model": "3.6.4000"
+    "dynamsoft-capture-vision-for-node-model": "3.6.6000"
   },
   "peerDependenciesMeta": {
     "dynamsoft-capture-vision-for-node-model": {
@@ -59,11 +59,11 @@
     }
   },
   "optionalDependencies": {
-    "dynamsoft-capture-vision-for-node-lib-darwin-universal2": "3.6.4000",
-    "dynamsoft-capture-vision-for-node-lib-linux-arm64": "3.6.4000",
-    "dynamsoft-capture-vision-for-node-lib-linux-x64": "3.6.4000",
-    "dynamsoft-capture-vision-for-node-lib-win32-ia32": "3.6.4000",
-    "dynamsoft-capture-vision-for-node-lib-win32-x64": "3.6.4000"
+    "dynamsoft-capture-vision-for-node-lib-darwin-universal2": "3.6.6000",
+    "dynamsoft-capture-vision-for-node-lib-linux-arm64": "3.6.6000",
+    "dynamsoft-capture-vision-for-node-lib-linux-x64": "3.6.6000",
+    "dynamsoft-capture-vision-for-node-lib-win32-ia32": "3.6.6000",
+    "dynamsoft-capture-vision-for-node-lib-win32-x64": "3.6.6000"
   },
   "devDependencies": {
     "@rollup/plugin-terser": "^0.4.4",
